@@ -46,7 +46,7 @@ Antes disso a divisão varia (2022_2: VBA 2,0; 2023_2: VBA 3,0).
 | Histograma | 2022_2, 2025_1, 2025_2, 2026_1 | |
 | Regressão (`linregress`, `polyfit`) | 2021, 2022_1, 2022_2, 2023_1, 2026_1 | |
 | Teste de mesa | 2023_2, 2026_1 | Uma linha de dificuldade |
-| Download de ações | 2021_2, 2024_1 Q6 (CPLE6) | Raro, pule |
+| Download de ações | 2021_2, 2024_1 Q6 (CPLE6) | Raro, mas foi dado em aula em 16/11; estude só a parte de Pandas depois do download (card G) |
 
 ## 4. O que muda entre provas
 

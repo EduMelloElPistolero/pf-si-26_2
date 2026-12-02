@@ -34,4 +34,6 @@
 5. **Diagonais:** principal é `i = j`; secundária é `i + j = n + 1`.
 6. **`range`:** começa em 0 e não inclui o último.
 7. **Arredondar × truncar:** quando pedem "sem arredondar" (2021_2), corte, não use `round`.
-8. **VBA:** `InputBox` devolve texto, então declare as variáveis numéricas e use `ReDim` depois de ler n.
+8. **VBA, arrays:** declare com tamanho fixo e grande, como `Dim x(100) As Double` (é o que o professor ensina). Nunca `Dim x(n)`, que não compila. Os laços vão até `n`, não até 100.
+9. **VBA, filtros:** se só alguns elementos entram no vetor (pares, positivos), conte com `k` e ordene ou percorra até `k`, não até `n`.
+10. **VBA:** `InputBox` devolve texto, então declare as variáveis numéricas (`As Double` ou `As Integer`).
