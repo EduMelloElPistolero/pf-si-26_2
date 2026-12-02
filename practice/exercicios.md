@@ -26,9 +26,9 @@ Resolva em papel, sem consultar. Gabarito no fim.
 **1.**
 ```vba
 Sub q()
+  Dim x(100) As Double
   Dim n As Integer, i As Integer, mn As Double, mx As Double
   n = InputBox("n")
-  Dim x() As Double: ReDim x(1 To n)
   For i = 1 To n: x(i) = InputBox("x" & i): Next i
   mn = x(1): mx = x(1)
   For i = 2 To n
@@ -38,7 +38,7 @@ Sub q()
   MsgBox "Maior: " & mx & vbCrLf & "Menor: " & mn
 End Sub
 ```
-**2.** Preencha `A(i,j) = i*j`; depois `For i..For j: If i > j Then k = k + 1: V(k) = A(i,j)` (dimensione V com n*(n−1)/2) e `Worksheets(2).Cells(m, 1) = V(m)`.
+**2.** Preencha `A(i,j) = i*j`; depois `For i..For j: If i > j Then k = k + 1: V(k) = A(i,j)` (declare `Dim V(1000)`) e `Worksheets(2).Cells(m, 1) = V(m)`.
 **3.** Card V3 (bolha) com `If x(j) < x(j+1)`; depois `Cells(i, 2) = x(i)`.
 **4.** `T(j, i) = A(i, j)`; imprimir `Cells(i, j) = A(i, j)` e `Cells(i, j + 4) = T(i, j)` (duas áreas diferentes).
 **5.** Card A.
@@ -48,8 +48,8 @@ End Sub
 **9.**
 ```python
 n = int(input()); ini = int(input()); fim = int(input())
-print(f"Vou montar a tabuada de {n} começando em {ini} e terminando em {fim}:")
+print("Vou montar a tabuada de " + str(n) + " começando em " + str(ini) + " e terminando em " + str(fim) + ":")
 for i in range(ini, fim + 1):
-    print(f"{n}x{i} = {n*i}")
+    print(str(n) + "x" + str(i) + " = " + str(n*i))
 ```
 **10.** `x = []`, `for sub in L:`, `for v in sub: x.append(v)`, `print(x)`.
