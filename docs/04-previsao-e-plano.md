@@ -37,5 +37,5 @@ Você não pode consultar nada, então o que conta é decorar **os esqueletos**,
 
 ## Sobre a nota mínima
 
-Com 4,0 em VBA, basta acertar uma questão (2,0) para passar de 1,5. Duas questões feitas só pela metade
+O mínimo real é 1,36; miramos em 1,5 para ter folga. Com 4,0 em VBA, basta acertar uma questão (2,0) para passar das duas marcas. Duas questões feitas só pela metade
 também podem chegar lá, mas isso depende da nota parcial, que não sabemos. Use o Python fácil como reserva.

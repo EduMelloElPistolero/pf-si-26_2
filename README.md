@@ -13,7 +13,7 @@ Fonte: `source/PF_provas_anteriores.pdf` (sem gabaritos; tabelas e figuras são 
 | **Pandas aparece em 9 de 10 provas** | Ver `docs/02-padroes.md` |
 | **Maior armadilha:** usar células quando se exige array, ou ignorar uma restrição = questão zerada | `docs/03-regras-de-correcao.md` |
 
-> Meta assumida: nota mínima de 1,5 em 10 (você citou 1,36 e 1,5; usei o mais seguro).
+> Nota mínima real: **1,36** de 10. Usamos **1,5** como meta de estudo, para ter folga.
 
 ## Estratégia em uma frase
 
